@@ -1,0 +1,302 @@
+"404":
+  backHome: "Wróć na stronę główną"
+  maybe: "Może pamięć podręczna płata figle — spróbuj wymusić odświeżenie?"
+  notFound: "404 Nie znaleziono"
+  sorry: "Przepraszamy, ta strona chyba nie istnieje"
+about:
+  content: "# Witaj"
+favoriteButton:
+  add: "Dodaj do ulubionych"
+  remove: "Usuń z ulubionych"
+home:
+  buyMeACoffee: "Postaw mi kawę"
+  categories:
+    allTools: "Wszystkie narzędzia"
+    favoriteTools: "Twoje ulubione narzędzia"
+    favoritesDndToolTip: "Przeciągnij i upuść, aby zmienić kolejność ulubionych"
+    newestTools: "Najnowsze narzędzia"
+  follow:
+    githubRepository: "Repozytorium IT-Tools na GitHubie"
+    p1: "Daj nam gwiazdkę na"
+    p2: "albo obserwuj nas na"
+    thankYou: "Dziękujemy!"
+    title: "Lubisz IT-Tools?"
+    twitterXAccount: "Konto IT-Tools na X"
+  home: "Strona główna"
+  nav:
+    about: "O IT-Tools"
+    aboutLabel: "O nas"
+    darkMode: "Tryb ciemny"
+    github: "Repozytorium GitHub"
+    githubRepository: "Repozytorium IT-Tools na GitHubie"
+    lightMode: "Tryb jasny"
+    mode: "Przełącz tryb ciemny/jasny"
+    twitterX: "Konto X"
+    twitterXAccount: "Konto IT-Tools na X"
+  subtitle: "Poręczne narzędzia dla deweloperów"
+  support: "Wspieraj rozwój IT-Tools"
+  toggleMenu: "Przełącz menu"
+  uiLib: "Biblioteka UI"
+search:
+  label: "Szukaj"
+toolCard:
+  new: "Nowe"
+tools:
+  base-converter:
+    description: "Konwertuj liczby między różnymi podstawami (dziesiętna, szesnastkowa, binarna, ósemkowa, base64, ...)."
+    title: "Konwerter podstawy liczby"
+  base64-file-converter:
+    description: "Konwertuj ciąg, plik lub obraz do reprezentacji Base64."
+    title: "Konwerter plików Base64"
+  base64-string-converter:
+    description: "Prosto koduj i dekoduj ciągi do/ze Base64."
+    title: "Kodowanie/dekodowanie Base64 (tekst)"
+  basic-auth-generator:
+    description: "Generuj nagłówek Basic Auth (Base64) z nazwy użytkownika i hasła."
+    title: "Generator Basic Auth"
+  bcrypt:
+    description: "Haszuj i porównuj ciągi tekstowe przy użyciu bcrypt. Bcrypt to funkcja haszująca oparta na szyfrze Blowfish."
+    title: "Bcrypt"
+  benchmark-builder:
+    description: "Łatwo porównuj czas wykonania zadań za pomocą prostego narzędzia online."
+    title: "Budowniczy benchmarków"
+  bip39-generator:
+    description: "Generuj passphrase BIP39 z istniejącej lub losowej mnemoniki albo uzyskaj mnemonikę z passphrase."
+    title: "Generator fraz BIP39"
+  camera-recorder:
+    description: "Zrób zdjęcie lub nagraj wideo z kamery internetowej lub kamery."
+    title: "Rejestrator kamery"
+  case-converter:
+    description: "Zmieniaj wielkość liter w ciągu, wybierając różne formaty."
+    title: "Konwerter wielkości liter"
+  categories:
+    converter: "Konwerter"
+    crypto: "Krypto"
+    data: "Dane"
+    development: "Programowanie"
+    favorite-tools: "Twoje ulubione narzędzia"
+    images and videos: "Obrazy i wideo"
+    math: "Matematyka"
+    measurement: "Pomiary"
+    network: "Sieć"
+    text: "Tekst"
+    web: "Web"
+  chmod-calculator:
+    description: "Oblicz uprawnienia i komendy chmod w wygodnym kalkulatorze online."
+    title: "Kalkulator chmod"
+  chronometer:
+    description: "Monitoruj czas trwania zadania. W zasadzie to stoper z podstawowymi funkcjami."
+    title: "Chronometr"
+  color-converter:
+    description: "Konwertuj kolory między formatami (hex, rgb, hsl oraz nazwy CSS)."
+    title: "Konwerter kolorów"
+  crontab-generator:
+    description: "Waliduj i generuj crontab oraz uzyskaj opis harmonogramu w języku naturalnym."
+    title: "Generator crontab"
+  date-converter:
+    description: "Konwertuj datę i czas na różne formaty."
+    title: "Konwerter daty i czasu"
+  device-information:
+    description: "Uzyskaj informacje o bieżącym urządzeniu (rozmiar ekranu, współczynnik pikseli, user agent, ...)."
+    title: "Informacje o urządzeniu"
+  docker-run-to-docker-compose-converter:
+    description: "Przekształcaj polecenia „docker run” w pliki docker-compose!"
+    title: "Konwerter docker run → docker-compose"
+  emoji-picker:
+    description: "Łatwo kopiuj i wklejaj emoji oraz sprawdzaj Unicode i wartości punktów kodowych."
+    title: "Wybór emoji"
+  encryption:
+    description: "Szyfruj tekst jawny i odszyfruj szyfrogram przy użyciu algorytmów takich jak AES, TripleDES, Rabbit czy RC4."
+    title: "Szyfruj / deszyfruj tekst"
+  eta-calculator:
+    description: "Kalkulator szacowanego czasu zakończenia (ETA), np. koniec pobierania pliku i jego czas trwania."
+    title: "Kalkulator ETA"
+  git-memo:
+    description: "Git to zdecentralizowany system kontroli wersji. Ta ściągawka zapewnia szybki dostęp do najpopularniejszych poleceń git."
+    title: "Ściągawka Git"
+  hash-text:
+    description: "Haszuj ciąg tekstowy wybraną funkcją: MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3 lub RIPEMD160."
+    title: "Haszuj tekst"
+  hmac-generator:
+    description: "Obliczaj HMAC (hashowy kod uwierzytelniania wiadomości) przy użyciu sekretu i wybranej funkcji haszującej."
+    title: "Generator HMAC"
+  html-entities:
+    description: "Escapuj lub cofnij escapowanie encji HTML (zamiana znaków <, >, &, \" i ' na wersje HTML)."
+    title: "Escape encji HTML"
+  html-wysiwyg-editor:
+    description: "Bogaty edytor HTML online WYSIWYG, natychmiast generuje kod źródłowy treści."
+    title: "Edytor HTML WYSIWYG"
+  http-status-codes:
+    description: "Lista wszystkich kodów statusu HTTP, ich nazw i znaczeń."
+    title: "Kody statusu HTTP"
+  iban-validator-and-parser:
+    description: "Waliduj i parsuj numery IBAN. Sprawdzaj poprawność, kraj, BBAN, czy to QR-IBAN oraz format przyjazny IBAN."
+    title: "Walidator i parser IBAN"
+  ipv4-address-converter:
+    description: "Konwertuj adres IP do postaci dziesiętnej, binarnej, szesnastkowej, a nawet reprezentacji IPv6."
+    title: "Konwerter adresu IPv4"
+  ipv4-range-expander:
+    description: "Dla podanych adresów początkowego i końcowego oblicz prawidłową podsieć IPv4 wraz z notacją CIDR."
+    title: "Ekspander zakresu IPv4"
+  ipv4-subnet-calculator:
+    description: "Parsuj bloki CIDR IPv4 i uzyskaj wszystkie potrzebne informacje o podsieci."
+    title: "Kalkulator podsieci IPv4"
+  ipv6-ula-generator:
+    description: "Generuj lokalne, nieroutowalne adresy IP dla swojej sieci zgodnie z RFC4193."
+    title: "Generator IPv6 ULA"
+  json-diff:
+    description: "Porównuj dwa obiekty JSON i uzyskaj ich różnice."
+    title: "Różnice JSON"
+  json-minify:
+    description: "Minimalizuj i kompresuj JSON przez usuwanie zbędnych białych znaków."
+    title: "Minimalizacja JSON"
+  json-prettify:
+    description: "Upiększ swój JSON do przyjaznej, czytelnej postaci."
+    title: "Formatowanie JSON"
+  json-to-csv:
+    description: "Konwertuj JSON do CSV z automatycznym wykrywaniem nagłówków."
+    title: "JSON do CSV"
+  json-to-toml:
+    description: "Parsuj i konwertuj JSON do TOML."
+    title: "JSON do TOML"
+  json-to-yaml-converter:
+    description: "Prosta konwersja JSON do YAML w trybie online na żywo."
+    title: "JSON do YAML"
+  jwt-parser:
+    description: "Parsuj i dekoduj JSON Web Token (JWT) i wyświetlaj jego zawartość."
+    title: "Parser JWT"
+  keycode-info:
+    description: "Poznaj keycode JavaScript, code, położenie i modyfikatory dla dowolnego wciśniętego klawisza."
+    title: "Informacje o klawiszu"
+  list-converter:
+    description: "Przetwarzaj dane kolumnowe i stosuj różne transformacje (transpozycja, prefiks/sufiks, odwracanie, sortowanie, małe litery, obcinanie wartości) na każdym wierszu."
+    title: "Konwerter list"
+  lorem-ipsum-generator:
+    description: "Lorem ipsum to tekst zastępczy używany do prezentacji wyglądu dokumentu lub kroju pisma bez realnej treści."
+    title: "Generator Lorem ipsum"
+  mac-address-generator:
+    description: "Podaj ilość i prefiks. Adresy MAC będą generowane w wybranej konwencji (małe/wielkie litery)."
+    title: "Generator adresów MAC"
+  mac-address-lookup:
+    description: "Znajdź dostawcę i producenta urządzenia na podstawie adresu MAC."
+    title: "Wyszukiwarka adresów MAC"
+  math-evaluator:
+    description: "Kalkulator do oceny wyrażeń matematycznych. Dostępne funkcje m.in. sqrt, cos, sin, abs itd."
+    title: "Ewaluator wyrażeń matematycznych"
+  mime-types:
+    description: "Konwertuj typy MIME na rozszerzenia plików i odwrotnie."
+    title: "Typy MIME"
+  numeronym-generator:
+    description: "Numeronim to słowo z liczbą w środku, np. „i18n” od „internationalization”, gdzie 18 to liczba liter między i a n."
+    title: "Generator numeronimów"
+  og-meta-generator:
+    description: "Generuj metatagi HTML Open Graph i społecznościowe dla swojej strony."
+    title: "Generator metatagów Open Graph"
+  otp-generator:
+    description: "Generuj i weryfikuj kody OTP oparte na czasie (jednorazowe hasła) do uwierzytelniania wieloskładnikowego."
+    title: "Generator kodów OTP"
+  password-strength-analyser:
+    description: "Sprawdź siłę swojego hasła za pomocą analizatora działającego wyłącznie po stronie klienta i narzędzia do szacowania czasu złamania."
+    title: "Analizator siły hasła"
+  pdf-signature-checker:
+    description: "Weryfikuj podpisy pliku PDF i sprawdzaj, czy zawartość była modyfikowana po podpisaniu."
+    title: "Weryfikator podpisu PDF"
+  percentage-calculator:
+    description: "Łatwo obliczaj procenty: z wartości na wartość lub z procentu na wartość."
+    title: "Kalkulator procentów"
+  phone-parser-and-formatter:
+    description: "Parsuj, waliduj i formatuj numery telefonów. Uzyskaj informacje jak kod kraju, typ itd."
+    title: "Parser i formater numerów telefonów"
+  qrcode-generator:
+    description: "Generuj i pobieraj kody QR dla adresu URL (lub tekstu) oraz dostosowuj kolory tła i pierwszego planu."
+    title: "Generator kodów QR"
+  random-port-generator:
+    description: "Generuj losowe numery portów poza zakresem „znanych” portów (0–1023)."
+    title: "Generator losowych portów"
+  roman-numeral-converter:
+    description: "Konwertuj liczby rzymskie na arabskie i odwrotnie."
+    title: "Konwerter liczb rzymskich"
+  rsa-key-pair-generator:
+    description: "Generuj nową losową parę kluczy RSA (prywatny/publiczny) w formacie PEM."
+    title: "Generator par kluczy RSA"
+  slugify-string:
+    description: "Uczyń ciąg bezpiecznym dla adresów URL, nazw plików i identyfikatorów."
+    title: "Slugify — bezpieczny ciąg"
+  sql-prettify:
+    description: "Formatuj i upiększaj zapytania SQL online (obsługa różnych dialektów SQL)."
+    title: "Formatowanie SQL"
+  string-obfuscator:
+    description: "Zaciemnij ciąg (np. sekret, IBAN, token), aby można go było udostępniać i identyfikować bez ujawniania treści."
+    title: "Zaciemnianie ciągu"
+  svg-placeholder-generator:
+    description: "Generuj obrazy SVG do użycia jako placeholdery w aplikacjach."
+    title: "Generator placeholderów SVG"
+  temperature-converter:
+    description: "Przeliczaj temperatury: Kelvin, Celsjusz, Fahrenheit, Rankine, Delisle, Newton, Réaumur i Rømer."
+    title: "Konwerter temperatur"
+  text-diff:
+    description: "Porównuj dwa teksty i zobacz różnice."
+    title: "Różnice tekstu"
+  text-statistics:
+    description: "Pozyskaj informacje o tekście: liczba znaków, słów, rozmiar w bajtach, itp."
+    title: "Statystyki tekstu"
+  text-to-binary:
+    description: "Konwertuj tekst do binarnej reprezentacji ASCII i odwrotnie."
+    title: "Tekst na binarny ASCII"
+  text-to-nato-alphabet:
+    description: "Zamieniaj tekst na fonetyczny alfabet NATO do przekazu ustnego."
+    title: "Tekst na alfabet NATO"
+  text-to-unicode:
+    description: "Parsuj i konwertuj tekst do Unicode i odwrotnie."
+    title: "Tekst ↔ Unicode"
+  token-generator:
+    button:
+      copy: "Kopiuj"
+      refresh: "Odśwież"
+    copied: "Token skopiowany do schowka"
+    copy: "Kopiuj"
+    description: "Generuj losowe ciągi znaków z wybranymi znakami: wielkie/małe litery, cyfry i/lub symbole."
+    length: "Długość"
+    lowercase: "Małe litery (abc...)"
+    numbers: "Cyfry (123...)"
+    refresh: "Odśwież"
+    symbols: "Symbole (!-;...)"
+    title: "Generator tokenów"
+    tokenPlaceholder: "Token..."
+    uppercase: "Wielkie litery (ABC...)"
+  toml-to-json:
+    description: "Parsuj i konwertuj TOML do JSON."
+    title: "TOML do JSON"
+  toml-to-yaml:
+    description: "Parsuj i konwertuj TOML do YAML."
+    title: "TOML do YAML"
+  ulid-generator:
+    description: "Generuj losowe ULID (Universally Unique Lexicographically Sortable Identifier)."
+    title: "Generator ULID"
+  url-encoder:
+    description: "Koduj tekst do formatu URL‑encoded („procentowe kodowanie”) lub dekoduj z niego."
+    title: "Kodowanie/dekodowanie URL"
+  url-parser:
+    description: "Parsuj adres URL na składniki (protokół, origin, parametry, port, użytkownik-hasło, ...)."
+    title: "Parser URL"
+  user-agent-parser:
+    description: "Wykrywaj i parsuj przeglądarkę, silnik, system, CPU oraz typ/model urządzenia z ciągu user-agent."
+    title: "Parser user-agenta"
+  uuid-generator:
+    description: "UUID to 128‑bitowy identyfikator używany do oznaczania informacji w systemach komputerowych. Możliwych UUID jest 16^32, czyli 2^128 (~3,4×10^38)."
+    title: "Generator UUID"
+  wifi-qrcode-generator:
+    description: "Generuj i pobieraj kody QR do szybkiego łączenia z sieciami Wi‑Fi."
+    title: "Generator QR do Wi‑Fi"
+  xml-formatter:
+    description: "Upiększ swój XML do przyjaznej, czytelnej postaci."
+    title: "Formatowanie XML"
+  yaml-prettify:
+    description: "Upiększ swój YAML do przyjaznej, czytelnej postaci."
+    title: "Formatowanie YAML"
+  yaml-to-json-converter:
+    description: "Prosta konwersja YAML do JSON w trybie online na żywo."
+    title: "YAML do JSON"
+  yaml-to-toml:
+    description: "Parsuj i konwertuj YAML do TOML."
+    title: "YAML do TOML"
